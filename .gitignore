@@ -33,3 +33,7 @@ node_modules/
 /test-results/
 /blob-report/
 /playwright/.cache/
+
+# Edith Docker infra (added locally, not part of upstream Krayin)
+.configs/mysql-data/
+.configs/redis-data/
